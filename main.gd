@@ -672,7 +672,7 @@ func draw_hud(font: Font) -> void:
 	var label := "SIMULARE [S]"
 	if ai_on:
 		bcol = Color("2f9e5b")
-		label = "SIMULARE: PORNITA"
+		label = "SIMULARE: ON"
 	draw_rect(AI_BUTTON, bcol)
 	draw_rect(AI_BUTTON, Color.WHITE, false, 2.0)
 	draw_string(font, Vector2(AI_BUTTON.position.x, AI_BUTTON.position.y + 20.0), label, HORIZONTAL_ALIGNMENT_CENTER, AI_BUTTON.size.x, 14, Color.WHITE)
@@ -701,8 +701,8 @@ func draw_title(font: Font) -> void:
 		"SPACE / UP  or  W   -  jump",
 		"",
 		"Jump up through a hole as it passes overhead.",
-		"Do not step on a hole - you fall a floor and get stunned.",
-		"Every jump opens a new hole somewhere.",
+		"Do not step on a hole - you fall a floor. Hit the ground and lose a life.",
+		"Every jump opens a new hole. No hole above? You bump your head.",
 		"Beware of snakes and aliens. Reach the top of 20 screens!",
 	]
 	var y := 310.0
