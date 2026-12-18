@@ -42,3 +42,6 @@ Deschide proiectul în Godot 4.8 (Import → `project.godot`) și apasă F5, sau
 
 ## Neverificat
 Aspectul și senzația jocului nu au fost verificate pe ecran de către Claude, doar prin simulări fără fereastră.
+
+## Licență și semnare
+Proiectul are licență MIT (vezi [LICENSE](LICENSE)). Politica de semnare a executabilului: [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md).

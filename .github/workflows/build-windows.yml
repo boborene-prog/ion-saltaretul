@@ -1,0 +1,37 @@
+name: Build Windows executable
+
+# Builds the Windows .exe from source. Run it by hand (Actions tab) or by pushing a tag like v1.1.
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Godot 4.8 with export templates
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.8.0
+          use-dotnet: false
+          include-templates: true
+
+      - name: Export Windows build
+        run: |
+          mkdir -p build
+          godot --headless --import || true
+          godot --headless --export-release "Windows Desktop" build/IonSaltaretul.exe
+
+      - name: Upload unsigned executable
+        id: upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: IonSaltaretul-unsigned
+          path: build/IonSaltaretul.exe
+
+      # After SignPath Foundation approves the project, add the signing step here
+      # (signpath/github-action-submit-signing-request) using the organization id,
+      # project slug and signing policy slug that SignPath gives you.
