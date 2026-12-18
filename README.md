@@ -2,6 +2,8 @@
 
 Joc arcade retro 2D, făcut în Godot 4.8 (GDScript). Tot jocul e într-un singur script, `main.gd`. Grafica e desenată din cod, iar sunetele sunt generate din cod (fără fișiere externe).
 
+Joacă online: https://boborene-prog.github.io/ion-saltaretul/
+
 ## Cum se joacă
 Sari în sus printr-o gaură care trece deasupra ta și nu pășești pe găurile de sub picioare. Fiecare săritură deschide o gaură nouă pe un etaj ales la întâmplare. Ajungi pe etajul 8 ca să termini nivelul. Sunt 20 de niveluri.
 
